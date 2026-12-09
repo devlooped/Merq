@@ -15,6 +15,7 @@
     <PackageReference Include="Microsoft.NET.Test.Sdk" />
     <PackageReference Include="PolySharp" />
     <PackageReference Include="Moq" />
+    <PackageReference Include="System.ComponentModel.Composition" VersionOverride="11.0.1" />
     <PackageReference Include="xunit" />
     <PackageReference Include="xunit.runner.visualstudio" />
     <PackageReference Include="Scriban" />
